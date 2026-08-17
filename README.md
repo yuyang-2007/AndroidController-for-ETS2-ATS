@@ -22,6 +22,14 @@
 | `adb.exe` / `AdbWin*.dll` | 内置 USB 调试工具（随附，无需另外安装） |
 | `config.json` | 电脑端配置文件 |
 | `使用说明.txt` | 详细使用说明 |
+| `android/` | 手机端 App 源码（Kotlin，可选自行构建） |
+| `receiver/` | 电脑端接收程序源码（Python，可选自行打包） |
+| `build.bat` | 电脑端一键打包脚本 |
+
+## 从源码构建（可选）
+
+- **电脑端 exe**：进入 `receiver` 目录，双击 `build.bat`（需安装 Python 3.10+），产物在 `receiver\dist\DriveController\`
+- **手机端 APK**：用 Android Studio 打开 `android` 目录，等待 Gradle 同步完成后执行 `assembleDebug`（需 Android SDK，首次会自动下载 Gradle 8.5）
 
 ## 快速开始
 

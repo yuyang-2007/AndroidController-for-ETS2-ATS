@@ -5,3 +5,18 @@ run.log
 # Python 缓存（_internal 内打包残留）
 __pycache__/
 *.pyc
+
+# Android 构建产物与本地配置
+android/.gradle/
+android/.idea/
+android/build/
+android/app/build/
+android/local.properties
+android/*.iml
+android/app/*.iml
+android/app/src/*.iml
+
+# Python 打包产物
+receiver/build/
+receiver/dist/
+receiver/*.spec
