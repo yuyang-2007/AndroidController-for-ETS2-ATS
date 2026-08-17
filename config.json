@@ -8,5 +8,10 @@
   "target_address": "",
   "prefer_usb": true,
   "wire_port": 45450,
-  "adb_path": ""
+  "adb_path": "",
+  "smoothing": {
+    "enabled": true,
+    "alpha": 0.45,
+    "deadzone": 0.01
+  }
 }
