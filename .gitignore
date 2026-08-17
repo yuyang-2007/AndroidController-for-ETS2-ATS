@@ -1,0 +1,7 @@
+# 运行日志（本地生成，无需上传）
+run.log
+*.log
+
+# Python 缓存（_internal 内打包残留）
+__pycache__/
+*.pyc

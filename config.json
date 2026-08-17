@@ -1,0 +1,12 @@
+{
+  "vjoy_device_id": 1,
+  "axis_map": {
+    "steer": "X",
+    "throttle": "Y",
+    "brake": "RZ"
+  },
+  "target_address": "",
+  "prefer_usb": true,
+  "wire_port": 45450,
+  "adb_path": ""
+}
